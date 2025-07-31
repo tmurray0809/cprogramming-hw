@@ -1,8 +1,3 @@
-/*
- * Homework 12
- * Timothy Murray
- */
-
 #include "hw12.h"
 
 #include <assert.h>
